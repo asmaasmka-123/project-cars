@@ -8,11 +8,13 @@
     -ms-transition: 0.3s;
     -o-transition: 0.3s;
 }
+
 html{
     scroll-behavior: smooth;
 }
 body{
     font-family: "Open Sans", sans-serif;
+     overflow-x: hidden;
 }
 ul{
     list-style-type: none;
